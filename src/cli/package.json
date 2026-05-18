@@ -1,0 +1,15 @@
+{
+    "name": "@sherlock/cli",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "build": "tsc"
+    },
+    "dependencies": {
+        "@sherlock/lib": "*",
+        "yargs": "^17.7.0"
+    },
+    "devDependencies": {
+        "@types/yargs": "^17"
+    }
+}

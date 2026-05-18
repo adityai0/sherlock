@@ -1,0 +1,31 @@
+{
+    "name": "sherlock",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": [
+        "src/lib",
+        "src/web",
+        "src/cli"
+    ],
+    "devDependencies": {
+        "@types/node": "^25.5.0",
+        "@vitest/coverage-v8": "^4.1.0",
+        "prettier": "^3.2.5",
+        "tsx": "^4.19.0",
+        "typescript": "^5.9.0",
+        "vitest": "^4.1.0"
+    },
+    "scripts": {
+        "build": "npm run build:cli && npm run build:web",
+        "build:cli": "npm --prefix src/cli run build",
+        "build:web": "npm --prefix src/web run build",
+        "start:cli": "node dist/cli/index.js",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:coverage": "vitest run --coverage",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "format:tests": "prettier --write tests/**/*.ts",
+        "format:src": "prettier --write src/**/*.ts"
+    }
+}
